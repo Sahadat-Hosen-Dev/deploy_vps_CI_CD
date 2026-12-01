@@ -9,6 +9,7 @@ applyMiddleware(app);
 app.get("/health", (req, res) => {
   res.status(200).json({
     health: "OK!",
+    check: "also work",
   });
 });
 
