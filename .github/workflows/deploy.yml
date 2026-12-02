@@ -21,5 +21,8 @@ jobs:
           key: ${{ secrets.SSH_KEY }}
           script: |
             cd /root/deploy_vps_CI_CD
-            git pull
+            git pull origin main
+            cat > .env <<'EOF'
+            PORT=${{ secrets.PORT }}
+            EOF
             docker compose up -d --build
