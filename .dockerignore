@@ -1,8 +1,10 @@
 node_modules
 .git
+.github
 .env
 *.log
 README.md
 Dockerfile
+docker-compose.yml
 .dockerignore
 .gitignore
